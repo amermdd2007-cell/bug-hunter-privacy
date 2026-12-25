@@ -19,16 +19,27 @@
 <body>
 <main>
   <h1>Bug Hunter – Privacy Policy</h1>
-  <p class="muted">Last updated: October 29, 2026</p>
+  <p class="muted">Last updated: December 25, 2026</p>
 
   <section>
-    <p>Bug Hunter is a coding puzzle game. The game does <strong>not</strong> sell or share your personal information; the ads it shows are provided by Google (see below).</p>
+    <p>Bug Hunter is a coding puzzle game. The game does <strong>not</strong> sell your personal information; the ads it shows are provided by Google (see below).</p>
     <ul>
-      <li>Your profile (name, age, study year and major) and your progress (stars, daily streak, achievements and settings) are stored on your device. Uninstalling the game deletes them.</li>
-      <li><strong>Google sign-in is optional</strong> and only used for the contest and the cloud backup. If you sign in, the developer's server stores your Google account ID, email address and first name, the name you choose for the leaderboard, the wins you send (which level, your answer and the day) so they can be checked, and your progress backup. This data is sent encrypted (HTTPS), is never sold or shared, and is used only to run the contest and restore your progress. You can delete your account and all of this data at any time in the game: <em>Settings → Google account → Delete account</em>, or by contacting the developer through the Google Play page.</li>
+      <li>Your profile (name, age, study year and major) and your progress (stars, daily streak, achievements and settings) are stored on your device. Your age, study year and major never leave it. Uninstalling the game deletes them. (Versions of the game before 3.2.0 included the profile in the cloud backup of signed-in players. Once you update, your next backup replaces the old one and no longer includes it.)</li>
+      <li><strong>Google sign-in is optional</strong>: it is for the leaderboard, duels, the cloud backup and inviting friends. If you sign in, the developer's server stores:
+        <ul>
+          <li>your Google account ID, email address and first name;</li>
+          <li>the name you show on the leaderboard and to the other players in a duel (at first, the name in your profile; you can change it);</li>
+          <li>the levels you solve, with your answer and the day, so they can be checked, and the levels you open or lose, so the hard ones can be improved;</li>
+          <li>the duels you finish: when, against players or robots, and whether you won;</li>
+          <li>your invites: your invite code, and which friend's code you used (typed by you, or taken from the invite link you installed the game with);</li>
+          <li>the result of Google Play's check that the game and phone are genuine, and your Pro purchase, if any, so it can be checked with Google Play;</li>
+          <li>a backup of your progress.</li>
+        </ul>
+        This data is sent encrypted (HTTPS), is never sold or shared, and is used only for these features. You can delete your account and all of this data at any time in the game: <em>Settings → Google account → Delete account</em>, or by contacting the developer through the Google Play page.</li>
       <li>The game works offline and does not require an account. When online, it downloads the game's settings, new challenges and content updates from the developer's server and from GitHub Pages (only the usual technical data of any internet request, such as your IP address, reaches these servers; nothing is linked to you unless you signed in).</li>
       <li><strong>Code Lab:</strong> when you press Run, the code you wrote and any input you typed are sent to a code-execution server (run by the developer, or the public <a href="https://judge0.com" style="color:#00E5FF">Judge0</a> service if the developer's server is unavailable) to be executed, and the output is returned. The developer's server deletes the code, input and output right after the run; the public Judge0 service follows its own policy. Do not put personal information in your code.</li>
-      <li>The game does not access your camera, microphone, contacts, location, photos or files.</li>
+      <li><strong>Course summaries</strong> (optional, for signed-in players): when you choose a course file (PDF or PowerPoint) for a summary, it is sent to the developer's server, which reads the text in it and does not keep the file. The text goes to an AI service, <a href="https://developers.cloudflare.com/workers-ai/platform/data-usage/" style="color:#00E5FF">Cloudflare</a> or <a href="https://console.groq.com/docs/your-data" style="color:#00E5FF">Groq</a>, which writes the summary. Their terms let them use it only to provide this service; Groq may keep it for up to 30 days to fix faults or look into abuse. The developer's server deletes the text as soon as the summary is ready, and keeps the summary (whoever hands in the same file gets the same one), which files you asked for, and the mistakes you report. The names of your files are part of your cloud backup. Do not choose files with personal information in them.</li>
+      <li>The game does not access your camera, microphone, contacts, location or photos, or any file except a course file you choose yourself.</li>
       <li>The game shows ads from <a href="https://policies.google.com/technologies/ads" style="color:#00E5FF">Google AdMob</a>. To show and measure ads, Google may collect device information such as the advertising ID, IP address and ad interactions, under the <a href="https://policies.google.com/privacy" style="color:#00E5FF">Google Privacy Policy</a>. Where the law requires it, the game asks for your consent first. You can reset or delete your advertising ID in your phone settings. Buying Pro removes the banner and between-level ads.</li>
       <li>The game does not use third-party analytics.</li>
       <li>If Google Play Games is enabled in a future version, scores and achievements are processed by Google under the
@@ -42,7 +53,7 @@
       <li>Tap <strong>Delete account</strong> and confirm.</li>
     </ol>
     <p>Or email <a href="mailto:amer.mdd.2007@gmail.com" style="color:#00E5FF">amer.mdd.2007@gmail.com</a> from the same Google account with the subject "Delete my Bug Hunter account".</p>
-    <p>This deletes your Google account ID, email, name, leaderboard name, the wins you sent and your cloud backup right away. Copies may remain in the server's daily backups for up to 14 days, then they are gone. Progress saved on your phone is not affected (uninstalling the game removes it).</p>
+    <p>This deletes your Google account ID, email, name, leaderboard name, invites, duel results, the levels you sent, the list of course files you asked summaries for, the mistakes you reported and your cloud backup right away. Copies may remain in the server's daily backups for up to 14 days, then they are gone. Progress saved on your phone is not affected (uninstalling the game removes it).</p>
     <p>Questions? Contact the developer through the game's Google Play store page.</p>
   </section>
 
@@ -50,26 +61,38 @@
 
   <section dir="rtl" lang="ar">
     <h2>سياسة الخصوصية – Bug Hunter</h2>
-    <p>Bug Hunter لعبة ألغاز برمجية، واللعبة <strong>لا</strong> تبيع معلوماتك الشخصية ولا تشاركها، أما الإعلانات فتقدّمها Google (انظر تحت).</p>
+    <p class="muted">آخر تحديث: 25 كانون الأول 2026</p>
+    <p>Bug Hunter لعبة ألغاز برمجية، وهي <strong>لا</strong> تبيع معلوماتك الشخصية. أما الإعلانات فتقدّمها Google (انظر أدناه).</p>
     <ul>
-      <li>بروفايلك (الاسم والعمر والسنة الدراسية والتخصص) وتقدّمك (النجوم والسلسلة اليومية والإنجازات والإعدادات) محفوظين على جهازك، وحذف اللعبة يحذفهم.</li>
-      <li><strong>تسجيل الدخول بجوجل اختياري</strong>، وهو فقط للمسابقة والنسخة الاحتياطية. إذا سجّلت دخول، يحفظ سيرفر المطوّر معرّف حسابك في Google وإيميلك واسمك الأول، والاسم الذي تختاره للوحة الصدارة، والانتصارات التي ترسلها (أي مرحلة وجوابك واليوم) للتحقق منها، ونسخة تقدّمك الاحتياطية. هذه البيانات تُرسَل مشفّرة (HTTPS)، ولا تُباع ولا تُشارَك، وتُستخدم فقط لإدارة المسابقة واسترجاع تقدّمك. تستطيع حذف حسابك وكل هذه البيانات بأي وقت من داخل اللعبة: <em>الإعدادات ← حساب جوجل ← احذف الحساب</em>، أو بالتواصل مع المطوّر من صفحة اللعبة على Google Play.</li>
-      <li>اللعبة تعمل بدون إنترنت ولا تحتاج حساباً. عند الاتصال بالإنترنت، تنزّل إعدادات اللعبة والتحديات الجديدة وتحديثات المحتوى من سيرفر المطوّر ومن GitHub Pages (يصل لهذه السيرفرات فقط ما يصل مع أي طلب إنترنت عادي، مثل عنوان IP، ولا يُربط بك إلا إذا سجّلت دخول).</li>
-      <li><strong>مختبر الكود:</strong> عند الضغط على تشغيل، يُرسَل الكود الذي كتبته وأي مدخلات كتبتها إلى سيرفر لتشغيل الأكواد (سيرفر المطوّر، أو خدمة <a href="https://judge0.com" style="color:#00E5FF">Judge0</a> العامة إذا لم يكن سيرفر المطوّر متاحاً) لتشغيله، وتعود النتيجة. سيرفر المطوّر يحذف الكود والمدخلات والنتيجة فور انتهاء التشغيل، وخدمة Judge0 العامة تتبع سياستها الخاصة. لا تضع معلومات شخصية في الكود.</li>
-      <li>اللعبة لا تصل إلى الكاميرا أو الميكروفون أو جهات الاتصال أو الموقع أو الصور أو الملفات.</li>
-      <li>اللعبة تعرض إعلانات من Google AdMob. لعرض الإعلانات وقياسها، ممكن أن تجمع Google معلومات عن الجهاز مثل معرّف الإعلانات وعنوان IP والتفاعل مع الإعلانات، حسب سياسة خصوصية Google. وفي الدول التي يطلب فيها القانون ذلك، تطلب اللعبة موافقتك أولاً. تستطيع إعادة ضبط معرّف الإعلانات أو حذفه من إعدادات هاتفك. شراء Pro يزيل إعلانات الشريط والإعلانات بين المراحل.</li>
-      <li>اللعبة لا تستخدم أدوات تحليل من أطراف أخرى.</li>
-      <li>إذا تم تفعيل Google Play Games في إصدار قادم، فإن النتائج والإنجازات تتم معالجتها من Google حسب سياسة خصوصية Google، وفقط إذا اخترت تسجيل الدخول.</li>
-      <li>اللعبة غير موجّهة للأطفال دون 13 سنة.</li>
+      <li>ملفك الشخصي (الاسم والعمر والسنة الدراسية والتخصص) وتقدّمك (النجوم والسلسلة اليومية والإنجازات والإعدادات) محفوظان على جهازك، وحذف اللعبة يحذفهما. والعمر والسنة الدراسية والتخصص لا تخرج من جهازك أبدًا. (كانت إصدارات اللعبة قبل 3.2.0 تضمّ الملف الشخصي إلى النسخة الاحتياطية لمن سجّل الدخول. وبعد أن تحدّث اللعبة تحلّ نسختك التالية محلّ القديمة، ولا يكون فيها.)</li>
+      <li><strong>تسجيل الدخول بجوجل اختياري</strong>، وهو للوحة الصدارة والمبارزات والنسخة الاحتياطية ودعوة الأصدقاء. إذا سجّلت الدخول، يحفظ خادم المطوّر:
+        <ul>
+          <li>معرّف حسابك في Google وبريدك الإلكتروني واسمك الأول؛</li>
+          <li>الاسم الظاهر في لوحة الصدارة وللاعبين الآخرين في المبارزة (وهو في البداية الاسم الذي كتبته في ملفك، وتستطيع تغييره)؛</li>
+          <li>المراحل التي تحلّها مع إجابتك ويومها للتحقق منها، والمراحل التي تفتحها أو تخسر فيها لتحسين المراحل الصعبة؛</li>
+          <li>المبارزات التي تنهيها: وقتها، وهل كانت ضد لاعبين أم روبوتات، وهل فزت؛</li>
+          <li>دعواتك: رمز دعوتك، ورمز الصديق الذي استخدمته (سواء كتبته بنفسك أو جاء مع رابط الدعوة الذي نزّلت منه اللعبة)؛</li>
+          <li>نتيجة فحص Google Play بأن اللعبة والجهاز أصليان، واشتراك Pro إن وُجد للتحقق منه لدى Google Play؛</li>
+          <li>نسخة احتياطية من تقدّمك.</li>
+        </ul>
+        تُرسَل هذه البيانات مشفّرة (HTTPS)، ولا تُباع ولا تُشارَك، وتُستخدم لهذه الميزات فقط. تستطيع حذف حسابك وكل هذه البيانات في أي وقت من داخل اللعبة: <em>الإعدادات ← حساب جوجل ← احذف الحساب</em>، أو بالتواصل مع المطوّر من صفحة اللعبة على Google Play.</li>
+      <li>تعمل اللعبة دون إنترنت ولا تحتاج إلى حساب. وعند الاتصال بالإنترنت، تنزّل إعداداتها والتحديات الجديدة وتحديثات المحتوى من خادم المطوّر ومن GitHub Pages (ولا يصل إلى هذه الخوادم إلا ما يصل مع أي طلب إنترنت عادي، مثل عنوان IP، ولا يُربط بك إلا إذا سجّلت الدخول).</li>
+      <li><strong>مختبر الكود:</strong> عند الضغط على تشغيل، يُرسَل الكود الذي كتبته وأي مدخلات كتبتها إلى خادم لتشغيل الأكواد (خادم المطوّر، أو خدمة <a href="https://judge0.com" style="color:#00E5FF">Judge0</a> العامة إذا لم يكن خادم المطوّر متاحًا)، ثم تعود النتيجة. يحذف خادم المطوّر الكود والمدخلات والنتيجة فور انتهاء التشغيل، وتتبع خدمة Judge0 العامة سياستها الخاصة. لا تضع معلومات شخصية في الكود.</li>
+      <li><strong>ملخصات المواد</strong> (اختيارية، لمن سجّل الدخول): عندما تختار ملف مادة (PDF أو PowerPoint) لتلخيصه، يُرسَل إلى خادم المطوّر، فيقرأ النص الذي فيه ولا يحتفظ بالملف. ويُرسَل النص إلى خدمة ذكاء اصطناعي تكتب الملخص، وهي <a href="https://developers.cloudflare.com/workers-ai/platform/data-usage/" style="color:#00E5FF">Cloudflare</a> أو <a href="https://console.groq.com/docs/your-data" style="color:#00E5FF">Groq</a>. ولا تسمح لهما شروطهما باستخدام النص إلا لتقديم هذه الخدمة، وقد تحتفظ به Groq مدة أقصاها 30 يومًا لإصلاح الأعطال أو التحقق من إساءة الاستخدام. ويحذف خادم المطوّر النص فور جهوز الملخص، ويحتفظ بالملخص (ومن يعطي الملف نفسه يحصل على الملخص نفسه)، وبالملفات التي طلبت تلخيصها، وبالأخطاء التي أبلغت عنها. وأسماء ملفاتك جزء من نسختك الاحتياطية. لا تختر ملفات فيها معلومات شخصية.</li>
+      <li>لا تصل اللعبة إلى الكاميرا أو الميكروفون أو جهات الاتصال أو الموقع أو الصور، ولا إلى أي ملف سوى ملف المادة الذي تختاره بنفسك.</li>
+      <li>تعرض اللعبة إعلانات من <a href="https://policies.google.com/technologies/ads" style="color:#00E5FF">Google AdMob</a>. لعرض الإعلانات وقياسها، قد تجمع Google معلومات عن الجهاز مثل معرّف الإعلانات وعنوان IP والتفاعل مع الإعلانات، وفق <a href="https://policies.google.com/privacy" style="color:#00E5FF">سياسة خصوصية Google</a>. وفي الدول التي يشترط فيها القانون ذلك، تطلب اللعبة موافقتك أولًا. تستطيع إعادة ضبط معرّف الإعلانات أو حذفه من إعدادات هاتفك. شراء Pro يزيل إعلانات الشريط والإعلانات بين المراحل.</li>
+      <li>لا تستخدم اللعبة أدوات تحليل من أطراف أخرى.</li>
+      <li>إذا فُعّلت خدمة Google Play Games في إصدار قادم، فستعالج Google النتائج والإنجازات وفق سياسة خصوصيتها، وفقط إذا اخترت تسجيل الدخول.</li>
+      <li>اللعبة غير موجّهة إلى الأطفال دون 13 سنة.</li>
     </ul>
     <h2 id="delete-ar">حذف حسابك وبياناتك في Bug Hunter</h2>
-    <p>لعبة Bug Hunter: Learn to Code، من المطوّر Amer Aldalaq. إذا سجّلت دخول بجوجل، تستطيع حذف حسابك والبيانات المحفوظة له على السيرفر:</p>
+    <p>لعبة Bug Hunter: Learn to Code، من المطوّر Amer Aldalaq. إذا سجّلت الدخول بجوجل، تستطيع حذف حسابك والبيانات المحفوظة له على الخادم:</p>
     <ol>
-      <li>افتح اللعبة وادخل على <strong>الإعدادات ← حساب جوجل</strong>.</li>
-      <li>اضغط <strong>احذف الحساب</strong> وأكّد.</li>
+      <li>افتح اللعبة وانتقل إلى <strong>الإعدادات ← حساب جوجل</strong>.</li>
+      <li>اضغط <strong>احذف الحساب</strong> ثم أكّد.</li>
     </ol>
-    <p>أو أرسل إيميل إلى amer.mdd.2007@gmail.com من نفس حساب جوجل بعنوان "احذف حسابي في Bug Hunter".</p>
-    <p>يتم فوراً حذف معرّف حسابك في Google وإيميلك واسمك واسم لوحة الصدارة والانتصارات التي أرسلتها ونسختك الاحتياطية. قد تبقى نسخ منها في النسخ الاحتياطية اليومية للسيرفر لمدة أقصاها 14 يوماً ثم تُحذف. التقدّم المحفوظ على هاتفك لا يتأثر (حذف اللعبة يحذفه).</p>
+    <p>أو أرسل بريدًا إلى <a href="mailto:amer.mdd.2007@gmail.com" style="color:#00E5FF">amer.mdd.2007@gmail.com</a> من حساب جوجل نفسه بعنوان "احذف حسابي في Bug Hunter".</p>
+    <p>يُحذف فورًا معرّف حسابك في Google وبريدك واسمك واسم لوحة الصدارة ودعواتك ونتائج مبارزاتك والمراحل التي أرسلتها وقائمة الملفات التي طلبت تلخيصها والأخطاء التي أبلغت عنها ونسختك الاحتياطية. وقد تبقى نسخ منها في النسخ اليومية للخادم مدة أقصاها 14 يومًا ثم تُحذف. ولا يتأثر التقدّم المحفوظ على هاتفك (حذف اللعبة يحذفه).</p>
     <p>لأي سؤال، تواصل مع المطوّر من صفحة اللعبة على Google Play.</p>
   </section>
 </main>
